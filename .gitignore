@@ -80,12 +80,3 @@ docs/_build/
 .prof
 *.cache
 
-# To reset files you've staged/committed that should now be ignored:
-# 1) Remove all files from the index (keeps files locally)
-#    git rm -r --cached .
-# 2) Re-add according to .gitignore
-#    git add .
-# 3) Commit the change
-#    git commit -m "Reset tracked files to match .gitignore"
-#
-# (These lines are comments — they won't affect git. Run the commands in your shell.)
